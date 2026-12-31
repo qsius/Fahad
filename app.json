@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Fahad Workout",
+    "slug": "gym",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.yourname.gymlog"
+    }
+  }
+}
